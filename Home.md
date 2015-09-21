@@ -1,5 +1,5 @@
 ##Welcome to the suyabay wiki!
 
-###A podcast for far all suya lovers around the world.
+###A podcast for all suya lovers around the world.
 
 
