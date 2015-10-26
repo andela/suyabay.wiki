@@ -1,4 +1,6 @@
-This wiki will guide you through all the things you need to successfully and easily find your way around SuyaBay Let's begin!
+This wiki will guide you through all the things you need to successfully and easily find your way around SuyaBay 
+
+Let's begin!
 
 
 ###Getting Started
