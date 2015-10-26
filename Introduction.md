@@ -7,7 +7,7 @@ If you are a contributor on this project, here a few things you must get acquain
 ###Front-End
 - Material CSS
 - jquery-2.1.1
-- [Osvaldas Valutis audioplayer.js](www.osvaldas.info)
+- [Osvaldas Valutis audioplayer.js](http://www.osvaldas.info)
 
 ###Third Party services
 - Messaging: Mandrill
