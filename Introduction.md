@@ -15,6 +15,6 @@ If you are a contributor on this project, here a few things you must know before
 - PHPUnit ~4.0
 
 ###Folder structure
-This is a very important. 
+- Place your views in the `resources` folder
 
 
