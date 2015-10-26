@@ -18,9 +18,14 @@ If you are a contributor on this project, here a few things you must know before
 - Place your views in the `resources` folder:
 
 `resources`
+
      `views`
+
          `app`
+
          `emails`
+
          `errors`
+         
 
 
