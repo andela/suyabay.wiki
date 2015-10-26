@@ -12,12 +12,12 @@ If you are a contributor on this project, here a few things you must know before
 - Oauth
 
 ###Testing
-- PHPUnit ~4.0
+- PHPUnit 4.0 was used as at the time of this development. All tests files should be placed in the `tests` which is in the root.
 
 ###Folder structure
 - Place your views in the `resources` folder:
 
-
+`
 
     views
 
@@ -35,7 +35,7 @@ If you are a contributor on this project, here a few things you must know before
 
         errors
 
-
+`
 
 
 
