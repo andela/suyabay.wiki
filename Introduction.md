@@ -1,15 +1,17 @@
 ##Getting Started
-If you are a contributor on this project, here a few things you must know before you start coding:
+If you are a contributor on this project, here a few things you must get acquainted with before you start coding:
 
 ###Stack
 - PHP/Laravel 5.1
 
 ###Front-End
 - Material CSS
+- jquery-2.1.1
+- Osvaldas Valutis audioplayer.js
 
 ###Third Party services
-- Messaging
-- Oauth
+- Messaging: Mandrill
+- Oauth: Facbook and Twitter
 
 ###Testing
 - PHPUnit 4.0 was used as at the time of this development. All tests files should be placed in the `tests` which is in the root.
