@@ -23,6 +23,14 @@ If you are a contributor on this project, here a few things you must know before
 
         app
 
+            includes
+
+                contents
+
+                sections
+
+            pages
+
         emails
 
         errors
