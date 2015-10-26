@@ -1,5 +1,7 @@
-##Welcome to the suyabay wiki!
+This wiki will guide you through all the things you need to successfully and easily find your way around SuyaBay Let's begin!
 
-###A podcast for all suya lovers around the world.
+###Stack
+Built with PHP and Laravel Framework 5.1.17
+
 
 
