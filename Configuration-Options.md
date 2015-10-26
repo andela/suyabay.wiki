@@ -2,7 +2,7 @@ You first need to add a .env file to the root of your cloned copy of this projec
 
 It should look like the one below:
 
-   `APP_ENV=local
+    APP_ENV=local
     APP_DEBUG=true
     APP_KEY=AkNYUFjZiKcJswJHWWh9AM940Cwk6D5v
 
