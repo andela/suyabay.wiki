@@ -39,9 +39,9 @@ Include the `scripts.js` file (**if not included**) on your layout
 <script src = "{!! load_asset('/js/scripts.js') !!}"></script>
 ```
 
-###Minify Css Files
+###Minify CSS files
 
-Laravel elixir is strict on the CSS syntax. An error will be thrown when you try to merge and minify an errored file.
+Laravel elixir is strict on the CSS syntax. An error will be thrown when you try to merge and minify an errored CSS file.
 
 To maintain best CSS practices, it is best to compile `CSS from SASS`. 
 
