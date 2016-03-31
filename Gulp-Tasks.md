@@ -7,7 +7,7 @@ For a faster loading time, it is recommended that we remove the white spaces, bl
 
 When working on a new javascript dependent feature, create a new js file in `public/js`.
 
-Once you are done, open `gulpfile.js` and add the file accordingly [*in alphabetical order*] to the scripts mix
+Once you are done, open `gulpfile.js` and add the file accordingly (**in alphabetical order**) to the scripts mix
 
 ```javascript
     /**
@@ -33,7 +33,7 @@ Once you are done, open `gulpfile.js` and add the file accordingly [*in alphabet
 
 Proceed to run `gulp --production` on your terminal.
 
-Include the `scripts.js` file (if not included) on your layout
+Include the `scripts.js` file (**if not included**) on your layout
 
 ```html
 <script src = "{!! load_asset('/js/scripts.js') !!}"></script>
