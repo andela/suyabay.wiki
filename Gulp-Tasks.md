@@ -38,3 +38,36 @@ Include the `scripts.js` file (**if not included**) on your layout
 ```html
 <script src = "{!! load_asset('/js/scripts.js') !!}"></script>
 ```
+
+###Minify Css Files
+
+Laravel elixir is strict on the CSS syntax. An error will be thrown when you try to merge and minify an errored file.
+
+To maintain best CSS practices, it is best to compile `CSS from SASS`. 
+
+####working on a new stylesheet
+
+1. If you are working on a new stylesheet, **DO NOT CREATE THE CSS file, in `public/css`**, Instead, create a SASS file in `resources\assets\sass`
+
+2. Chain a new `sass` function in `gulpfile.js` and pass the name of the SASS file.
+
+```javascript
+mix.sass('main.scss')
+   .sass('audioplayer.scss')
+   .sass('mysassfile.scss');
+``` 
+
+3. Run `gulp` to compile
+
+This will create a css file in `public/css` that matches the same name.
+
+####working on an existing stylesheet
+
+1. make the changes in the SASS file.
+2. Run `gulp` to compile
+
+
+When your are satisfied with the changes you have made, run `gulp --production` to minify the files.
+
+
+You may also want to run `gulp watch` to reflect any changes made in the SASS or JS files as they happen.
