@@ -1,6 +1,18 @@
 #Gulp Tasks
 Laravel provides elixir, a fluent js API that enables one to perform gulp tasks such as compiling less and sass to CSS, running tests automatically in `PHPUnit` and `phpspec`, compiling CoffeeScript, copying and minifying files.
 
+###Getting Started
+
+You need to have Node installed onto your computer before you can install Gulp.
+
+If you do not have Node installed already, you can get it by downloading it via this link: http://nodejs.org.
+
+After installation, `run node -v` on your terminal to verify that node is properly installed. Also, verify npm by `running npm -v`. After this have being verified, run `npm init` to initialize package.JSON file.
+
+### Installing Gulp
+
+To install gulp, simply run `npm install -g gulp`. To verify if gulp is installed, run `gulp -v`. Finally, run `npm install --save-dev gulp` to install gulp locally.
+
 ###Minifying Javascript files
 
 For a faster loading time, it is recommended that we remove the white spaces, block delimiters and new lines in js files during production.
